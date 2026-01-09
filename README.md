@@ -40,4 +40,17 @@ Join us on this journey to reimagine the future of recruitment with machine lear
 
 
 
+
+## Architecture & Workflow
+
+The system follows a simple pipeline to transform raw resumes into useful recommendations:
+
+1. **Resume Parsing** – Raw resume documents (PDF, TXT, HTML) are ingested and parsed using natural language processing to extract key fields such as contact details, skills, education and work experience.
+2. **Feature Extraction** – The parsed text is transformed into numerical features using techniques like TF‑IDF vectorization. These features capture the importance of words across the dataset.
+3. **Classification** – A machine‑learning model (e.g., logistic regression or support vector machine) categorizes each resume into predefined job categories based on the extracted features.
+4. **Job Recommendation** – Using the category and feature vectors, a recommendation algorithm suggests suitable job openings to each candidate, matching their skills and experience to roles.
+5. **Feedback & Iteration** – Recruiters can review recommendations and provide feedback to improve the model over time.
+
+This workflow ensures that the system can automatically process large volumes of resumes, classify them accurately and generate relevant job recommendations.
+
 "# AI-Driven-Resume-Screening-Recommendation-System" 
